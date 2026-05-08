@@ -1,0 +1,140 @@
+# ============================================================
+# wrangler.toml – VIRALIN Edge Directory (Full Domain)
+# Production Ready
+# ============================================================
+
+name = "viralin-edge"
+main = "index.js"
+compatibility_date = "2025-01-10"
+
+[vars]
+# Brand & SEO
+BRAND         = "KONTEN21"
+TLD           = "COM"
+TAGLINE       = "Direktori situs bokep terbaru dan terpercaya Indonesia"
+SITE_URL      = "https://konten21.com"      # ← GANTI DENGAN DOMAIN ANDA
+SITE_TITLE    = "konten21.com – Direktori Situs Bokep Viral Terlengkap & Terupdate"
+DESCRIPTION   = "konten21.com adalah direktori khusus situs bokep terpercaya di Indonesia. Temukan puluhan situs dewasa pilihan, lengkap dengan status akses real-time, filter kategori, dan update harian. Nonton bokep jadi lebih mudah dan aman."
+KEYWORDS      = "bokep, situs bokep, video bokep, streaming bokep, bokep indo, bokep viral, igo, semi, link bokep, direktori bokep"
+AUTHOR        = "konten21.com"
+LOCALE        = "id_ID"
+THEME_COLOR   = "#07090e"
+TIMEOUT_MS    = "7000"
+TOKEN_TTL_MS  = "3600000"
+
+# ============================================================
+# DOMAINS_JSON (11 domain)
+# ============================================================
+DOMAINS_JSON = '''
+[
+  { 
+    name: "Sangelink", 
+    url: "https://z1.sange.link", 
+    desc: "Koleksi video bokep viral terbaru setiap hari – update nonstop, banyak genre, cocok buat yang suka konten fresh.", 
+    tags: ["bokep", "viral", "update-harian", "gratis"] 
+  },
+  { 
+    name: "Kocokin", 
+    url: "https://z1.kocokin.top", 
+    desc: "Nonton streaming bokep gratis tanpa buffer – server cepat, HD, langsung tonton tanpa ribet.", 
+    tags: ["bokep", "streaming", "HD", "2026", "gratis"] 
+  },
+  { 
+    name: "Colmekin", 
+    url: "https://z1.colmekin.top", 
+    desc: "Situs bokep lokal Indonesia terlengkap – mulai dari video indo, semi, sampai skandal terbaru.", 
+    tags: ["bokep", "indo", "lokal", "terlengkap", "skandal"] 
+  },
+  { 
+    name: "Viralin", 
+    url: "https://z1.viralin.top", 
+    desc: "Bokep skandal viral kualitas amatir – video asli, panas, dan paling dicari pecinta konten real.", 
+    tags: ["bokep", "amatir", "skandal", "viral", "non-profesional"] 
+  },
+  { 
+    name: "Enakin", 
+    url: "https://z1.enakin.top", 
+    desc: "Video remaja indo terupdate – konten muda-mudi, fresh, dan selalu trending setiap minggu.", 
+    tags: ["bokep", "remaja", "indo", "trending", "2026"] 
+  },
+  { 
+    name: "Javbosku", 
+    url: "https://vod.javbosku.com", 
+    desc: "Koleksi bokep jepang setiap hari – JAV terlengkap, subtitle indo, artis favorit kamu.", 
+    tags: ["bokep", "jepang", "JAV", "sub-indo", "artis-jepang"] 
+  },
+  { 
+    name: "Konten21", 
+    url: "https://z1.konten21.com", 
+    desc: "Streaming bokep gratis tanpa buffer – kualitas 4K, loading kilat, cocok buat nonton malam-malam.", 
+    tags: ["bokep", "2026", "streaming", "4K", "no-buffer"] 
+  },
+  { 
+    name: "Indobosku", 
+    url: "https://z1.indobosku.com", 
+    desc: "Bokep indonesia skandal viral – khusus konten lokal paling panas, terbaru, dan eksklusif.", 
+    tags: ["bokep", "indo", "skandal", "viral", "eksklusif"] 
+  },
+  { 
+    name: "Aibokep", 
+    url: "https://z1.aibokep.com", 
+    desc: "Video dewasa barat terupdate – koleksi bokep barat HD, aktris terkenal, dan scene panas.", 
+    tags: ["bokep", "barat", "HD", "2026", "artis-barat"] 
+  },
+  { 
+    name: "Bokepbagus", 
+    url: "https://z1.bokepbagus.com", 
+    desc: "Video dewasa indo terupdate – nomor 1 untuk bokep indo berkualitas, streaming mulus, tanpa iklan mengganggu.", 
+    tags: ["bokep", "indo", "terupdate", "no-iklan", "streaming"] 
+  }
+]
+'''
+
+# ============================================================
+# TAGS_JSON (Semua tag unik dari domain di atas)
+# ============================================================
+TAGS_JSON = '''
+"bokep", "viral", "indo", "jepang", "barat", "streaming", "HD", "2026", "gratis", "skandal", "amatir", "update-harian", "no-iklan"]
+'''
+
+# ============================================================
+# FAQ_JSON (Sama dengan fallback)
+# ============================================================
+FAQ_JSON = '''
+[
+  {"q":"Apa itu konten21.com?","a":"konten21.com adalah direktori khusus situs bokep terpercaya di Indonesia. Kami mengumpulkan link-link situs dewasa pilihan dari berbagai genre dan menyediakan pengecekan status akses secara real-time, sehingga kamu selalu tahu apakah sebuah domain bokep bisa diakses atau sudah diblokir."},
+  {"q":"Apakah semua situs bokep di sini gratis?","a":"Sebagian besar situs yang kami daftarkan menyediakan konten gratis. Namun beberapa mungkin memiliki fitur premium berbayar. Setiap situs akan ditandai jika ada informasi berbayar."},
+  {"q":"Bagaimana cara mengetahui situs bokep masih hidup atau diblokir?","a":"Kami menggunakan sistem dual-probe: pengecekan dari Cloudflare Edge (server-side) dan dari browser kamu langsung (client-side). Kombinasi keduanya memberi tahu status 'Online', 'Lambat', 'Diblokir ISP', atau 'Offline'."},
+  {"q":"Apakah aman menggunakan konten21.com?","a":"Ya. Semua redirect menggunakan token HMAC-signed sementara sehingga URL asli situs bokep tidak pernah terlihat. Kami tidak menyimpan riwayat klik atau data pribadi. Sebagai pengguna, selalu gunakan antivirus dan VPN untuk keamanan ekstra saat mengakses situs dewasa."},
+  {"q":"Apa arti status 'Diblokir ISP'?","a":"Status 'Diblokir ISP' berarti server situs bokep tersebut aktif dan bisa dijangkau dari luar Indonesia, namun ISP (provider internet) kamu memblokir akses — biasanya akibat pemblokiran dari Kominfo. Solusinya gunakan VPN atau ganti DNS."},
+  {"q":"Apakah ada API untuk mengakses data domain bokep?","a":"Ya! API publik tersedia di /api/domains. Kamu bisa filter berdasarkan kategori bokep. Dokumentasi ada di halaman API."},
+  {"q":"Seberapa sering daftar domain bokep diperbarui?","a":"Daftar domain diperbarui setiap hari. Status akses dicek secara otomatis setiap kali halaman dimuat, jadi informasi selalu terkini."},
+  {"q":"Bagaimana cara menambahkan situs bokep favorit saya?","a":"Klik tombol 'Fav' di kartu domain mana pun. Favorit kamu tersimpan di browser (localStorage) tanpa perlu akun, dan bisa diakses melalui filter 'Favorit'."}
+]
+'''
+
+# ============================================================
+# Article (diperpendek dari fallback, bisa diubah)
+# ============================================================
+ARTICLE_ENABLED = "true"
+ARTICLE_TITLE = "Apa Itu konten21.com? Direktori Situs Bokep Terlengkap di Indonesia"
+ARTICLE_CONTENT = "<p>Di era digital yang serba terbuka, menikmati konten dewasa seperti video bokep menjadi pilihan banyak orang. Namun, mencari situs bokep yang masih aktif, tidak diblokir, dan aman dari malware seringkali merepotkan. <strong>konten21.com</strong> hadir sebagai solusi: sebuah direktori khusus situs bokep yang mengumpulkan puluhan link bokep terbaru dari berbagai genre dalam satu platform yang mudah digunakan.</p><p>Berbeda dari direktori biasa, konten21.com dilengkapi dengan teknologi <strong>pengecekan status real-time</strong> yang bekerja langsung dari browser kamu. Sistem kami mendeteksi apakah sebuah domain bokep dapat diakses, sedang lambat, diblokir ISP, atau benar-benar offline — semuanya transparan dan akurat. Tidak perlu buka satu per satu untuk coba-coba!</p><h3>Mengapa konten21.com Direktori Bokep Paling Dicari?</h3><p>Sistem dual-probe kami menggabungkan pengecekan dari sisi server (Cloudflare Edge) dan sisi client (browser pengguna). Ini memungkinkan deteksi yang sangat akurat: kami bisa membedakan antara server bokep yang memang mati versus domain yang diblokir oleh ISP Indonesia (seperti Indihome, Telkomsel, dll). Tidak ada lagi kebingungan soal \"apakah situsnya down atau diblokir?\"</p><p>Selain itu, semua link dialihkan melalui token HMAC-signed yang bersifat sementara — artinya URL asli situs bokep tidak pernah terekspos ke publik, melindungi kamu dari pelacak dan menjaga privasi.</p><h3>Fitur Unggulan untuk Pecinta Bokep</h3><p>konten21.com menawarkan filter kategori (bokep barat, jepang, indo, semi, igo, dll), pencarian teks instan, penanda favorit yang tersimpan di browser, serta status real-time apakah link masih hidup atau diblokir. Daftar domain bokep diperbarui setiap hari untuk memastikan kamu selalu punya akses ke situs-situs bokep terbaru.</p><p>Jadi, jika kamu mencari situs bokep streaming terbaru, video viral, atau link alternatif bokep yang tidak diblokir, <strong>konten21.com</strong> adalah teman setiamu.</p>"
+
+FAQ_ENABLED = "true"
+
+# ============================================================
+# Secret (WAJIB diisi via CLI, jangan di sini)
+# ============================================================
+# LINK_SECRET = ""
+
+# ============================================================
+# Routing (sesuaikan zone_name dengan domain yang terdaftar di Cloudflare)
+# ============================================================
+routes = [
+  { pattern = "konten21.com/*", zone_name = "konten21.com" }
+]
+
+# ============================================================
+# Production environment (jika butuh staging, buat [env.staging])
+# ============================================================
+# Tidak perlu env.production karena vars di atas sudah untuk production
